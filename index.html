@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialSphere - Your Social Network</title>
+    <meta name="description" content="Create, share, and interact with posts on SocialSphere">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">SocialSphere</a>
+                <div class="nav-links" id="nav-links"></div>
+                <div class="user-info">
+                    <img src="https://picsum.photos/40?random=100" alt="User Avatar" class="user-avatar">
+                    <span>Vishal</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Left Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Profile Info</h3>
+                    <div class="user-info">
+                        <img src="https://picsum.photos/60?random=101" alt="Profile Picture" class="post-avatar">
+                        <div class="post-user-info">
+                            <div class="post-user-name">Vishal</div>
+                            <div class="post-user-handle">@vishy</div>
+                        </div>
+                    </div>
+                    <div class="stats" id="user-stats"></div>
+                </div>
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Friends Online</h3>
+                    <div class="friend-list" id="online-friends"></div>
+                </div>
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Quick Links</h3>
+                    <div id="quick-links"></div>
+                </div>
+            </aside>
+
+            <!-- Center Content -->
+            <main>
+                <!-- Create Post -->
+                <div class="create-post">
+                    <h3 class="create-post-title">Create a New Post</h3>
+                    <textarea id="post-content" class="post-input" placeholder="What's on your mind today? Share your thoughts..."></textarea>
+                    <div class="post-actions">
+                        <button id="create-post-btn" class="action-btn">Post</button>
+                        <button id="clear-post-btn" class="action-btn delete">Clear</button>
+                    </div>
+                </div>
+
+                <!-- Posts Feed -->
+                <div class="posts-feed">
+                    <h3 class="feed-title">Recent Posts</h3>
+                    <div id="posts-container"></div>
+                </div>
+            </main>
+
+            <!-- Right Sidebar -->
+            <aside class="sidebar sidebar-right">
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Trending Topics</h3>
+                    <div id="trending-topics"></div>
+                </div>
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Notifications</h3>
+                    <div id="notifications"></div>
+                </div>
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Activity</h3>
+                    <div id="activity-feed"></div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 class="footer-title">SocialSphere</h4>
+                    <p style="color: #ddd; margin-bottom: 15px;">Connect with friends, share moments, and discover content.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Links</h4>
+                    <div id="footer-links-1"></div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Support</h4>
+                    <div id="footer-links-2"></div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Legal</h4>
+                    <div id="footer-links-3"></div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 SocialSphere. All rights reserved.</p>
+                <div id="social-icons"></div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
